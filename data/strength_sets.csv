@@ -645,3 +645,23 @@ date,workout,exercise,set,set_type,weight_kg,reps,rpe,notes,source_id
 2026-11-25,other,Crucifixo Baixo (Cabo),3,normal,20,9,,,21124777929
 2026-11-25,other,Supino Sentado (Máquina),1,normal,45,9,,,21124777929
 2026-11-25,other,Supino Sentado (Máquina),2,normal,45,8,,,21124777929
+2026-11-29,other,Rosca Direta (Halter),1,normal,35,8,,Hevy 'Treino da tarde 💪',21168515464
+2026-11-29,other,Rosca Direta (Halter),2,failure,35,6,,,21168515464
+2026-11-29,other,Rosca Direta (Halter),3,drop,30,4,,,21168515464
+2026-11-29,other,Rosca Direta (Halter),4,failure,30,7,,,21168515464
+2026-11-29,other,Rosca Direta (Halter),5,drop,25,3,,,21168515464
+2026-11-29,other,Agachamento (Barra),1,warmup,20,11,,,21168515464
+2026-11-29,other,Agachamento (Barra),2,normal,60,10,,,21168515464
+2026-11-29,other,Agachamento (Barra),3,normal,70,11,,,21168515464
+2026-11-29,other,Agachamento (Barra),4,normal,70,10,,,21168515464
+2026-11-29,other,Desenvolvimento de Ombros Sentado (Máquina),1,normal,65,12,,,21168515464
+2026-11-29,other,Desenvolvimento de Ombros Sentado (Máquina),2,normal,70,10,,,21168515464
+2026-11-29,other,Desenvolvimento de Ombros Sentado (Máquina),3,normal,70,10,,,21168515464
+2026-11-29,other,Puxada Alta (Cabo),1,normal,55,11,,,21168515464
+2026-11-29,other,Puxada Alta (Cabo),2,failure,65,6,,,21168515464
+2026-11-29,other,Puxada Alta (Cabo),3,drop,55,4,,,21168515464
+2026-11-29,other,Puxada Alta (Cabo),4,normal,57.5,11,,,21168515464
+2026-11-29,other,Supino Iso-Lateral (Máquina),1,normal,40,11,,,21168515464
+2026-11-29,other,Supino Iso-Lateral (Máquina),2,failure,60,10,,,21168515464
+2026-11-29,other,Supino Iso-Lateral (Máquina),3,normal,60,10,,,21168515464
+2026-11-29,other,Supino Iso-Lateral (Máquina),4,drop,40,7,,,21168515464
