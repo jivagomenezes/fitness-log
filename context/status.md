@@ -1,8 +1,8 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-05 22:51. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-06 08:50. Não editar à mão. O plano está em `plano.md`.
 
-**Hoje:** sáb 05/12/2026 · **Bloco 5K:** semana 11 de 13 (início 21/09/2026) · **FC máx:** 192
+**Hoje:** dom 06/12/2026 · **Bloco 5K:** semana 11 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
@@ -12,7 +12,8 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| sáb 05/12 (hoje) | 🏃 z2 5.04 km, 7:54/km, FC 145; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 48 ms |
+| dom 06/12 (hoje) | descanso / sem registro | – |
+| sáb 05/12 | 🏃 z2 5.04 km, 7:54/km, FC 145; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 48 ms |
 | sex 04/12 | descanso / sem registro | – · – · – · 54 ms · 2.9k passos |
 | qui 03/12 | descanso / sem registro | – · – · – · 61 ms · 10.7k passos |
 | qua 02/12 | 🏃 z2 10.01 km, 6:02/km, FC 148 | – · – · – · 56 ms · 12.8k passos |
@@ -25,7 +26,6 @@
 | qua 25/11 | 🏃 z2 5.02 km, 7:12/km, FC 146; 🏋️ treino outro (19 séries, 6 exercícios) | – · – · – · 63 ms · 11.2k passos |
 | ter 24/11 | descanso / sem registro | – · – · – · 52 ms · 10.2k passos |
 | seg 23/11 | 🏃 z2 6.09 km, 6:27/km, FC 143 | – · – · – · 49 ms · 12.5k passos |
-| dom 22/11 | descanso / sem registro | – |
 
 ## Volume semanal
 
@@ -158,7 +158,7 @@
 | outro | triceps | Tríceps na Polia Unilateral (Cabo) | 28/10 | 15 kg × 10 | 4 | 5 kg × 20 | ↑ |
 | outro | triceps | Tríceps na Polia com Corda | 24/10 | 12.5 kg × 15 | 3 | 15 kg × 20 | ↓ |
 
-Séries por grupo muscular (últimos 7 dias): biceps 10, ombro 6, peito 6, triceps 5, costas 4, quadriceps 3, posterior 3
+Séries por grupo muscular (últimos 7 dias): biceps 5, triceps 5, posterior 3, ombro 3, peito 2
 
 ## Recuperação
 
@@ -167,12 +167,12 @@ Séries por grupo muscular (últimos 7 dias): biceps 10, ombro 6, peito 6, trice
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 54.9 | 56.2 | 7/26 |
-| FC repouso | 53.2 | 59.2 | 5/24 |
-| sono (h) | 6.1 | 7.1 | 5/23 |
-| sono profundo (h) | 0.9 | 0.7 | 5/23 |
-| sono REM (h) | 1.7 | 1.8 | 5/23 |
-| passos | 9055 | 10765 | 5/24 |
-| kcal ativas | 706 | 779 | 5/24 |
-| kcal em repouso | 1867 | 1878 | 5/24 |
+| HRV noite (ms) | 54.2 | 56.3 | 6/26 |
+| FC repouso | 53.2 | 59 | 4/24 |
+| sono (h) | 5.6 | 7.1 | 4/23 |
+| sono profundo (h) | 0.9 | 0.7 | 4/23 |
+| sono REM (h) | 1.5 | 1.9 | 4/23 |
+| passos | 7474 | 10710 | 4/24 |
+| kcal ativas | 553 | 774 | 4/24 |
+| kcal em repouso | 1851 | 1877 | 4/24 |
 | VO2máx estimado (Watch) | 47.9 | 50.2 | 1/3 |
