@@ -1,6 +1,6 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-08 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-08 22:50. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** ter 08/12/2026 · **Bloco 5K:** semana 12 de 13 (início 21/09/2026) · **FC máx:** 192
 
@@ -12,7 +12,7 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| ter 08/12 (hoje) | descanso / sem registro | – |
+| ter 08/12 (hoje) | 🏃 tempo 8 km, 6:09/km, FC 154 | – |
 | seg 07/12 | descanso / sem registro | – |
 | dom 06/12 | 🏋️ treino outro (13 séries, 5 exercícios) | – |
 | sáb 05/12 | 🏃 z2 5.04 km, 7:54/km, FC 145; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 48 ms |
@@ -31,7 +31,7 @@
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 07/12 (atual) | 0 | 0 | – | 0 | 0 | 0 |
+| 07/12 (atual) | 8 | 1 | – | 0 | 0 | 0 |
 | 30/11 | 15.1 | 2 | – | 2 | 31 | 11776 |
 | 23/11 | 21.1 | 3 | – | 2 | 38 | 15510 |
 | 16/11 | 0 | 0 | – | 0 | 0 | 0 |
@@ -53,12 +53,12 @@
 
 | data | tipo | local | km | tempo | pace | FC méd/máx | zonas Z1-2 · Z3 · Z4-5 | RPE | notas |
 |---|---|---|---|---|---|---|---|---|---|
+| ter 08/12 | tempo | esteira | 8 | 49:09 | 6:09/km | 154/177 | – | – | Strava 'Indoor Running' sem descrição (esteira); tipo a confirmar (inferido tempo: bloco contínuo de 4,06 km em 20:01, ~4:56/km, FC média 168, máx 177; plano previa intervalado na terça); aquecimento 2,01 km em 12:52 (FC média 138), desaquecimento 1,43 km em 11:11 (FC média 150) + 500 m caminhando em 5:05; pace médio ~6:08/km; 1 conquista no Strava; tempo decorrido 49:09 |
 | sáb 05/12 | z2 | esteira | 5.04 | 39:51 | 7:54/km | 145/156 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino da tarde 12:40); tipo a confirmar (inferido z2/recovery: 5 voltas de 1 km em 7:36–8:13 com FC média 144–147, máx 156 no 1º km); pace médio ~7:54/km; tempo decorrido 39:51; seguida de 'Pedalada da tarde' (Ride, 31 min, ignorada) |
 | qua 02/12 | z2 | rua | 10.01 | 1:00:26 | 6:02/km | 148/168 | – | – | Strava 'Corrida ao entardecer' sem descrição (rua, Lisboa: voltas no Jardim do Campo Grande); tipo a confirmar (inferido z2: ritmo constante ~6:02/km, segmentos do Campo Grande com FC média 148–150, máx 168; quarta-feira); melhores esforços no Strava: 5 km 29:03, 10 km 1:01:03 (2 PRs no Strava); tempo decorrido 1:01:20 |
 | dom 29/11 | longao | esteira | 10.02 | 1:07:36 | 6:45/km | 148/170 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino da tarde 15:35); tipo a confirmar (inferido long: domingo = longão no plano; 9,52 km a ~6:51/km com FC média 147, máx 154 + 500 m finais a ~4:52/km com FC média 163, máx 170); pace médio ~6:45/km; tempo decorrido 1:07:36 |
 | qua 25/11 | z2 | esteira | 5.02 | 36:11 | 7:12/km | 146/159 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino noturno 20:18); tipo a confirmar (inferido z2/recovery: 5 voltas de 1 km em 7:01–7:17 com FC média 142–147, máx 159 no 1º km); pace médio ~7:12/km; tempo decorrido 36:11 |
 | seg 23/11 | z2 | esteira | 6.09 | 39:18 | 6:27/km | 143/153 | – | – | Strava 'Indoor Running' sem descrição (esteira); tipo a confirmar (inferido z2: volta inicial de 380 m a ~7:09/km (FC 124) + 5,71 km a ~6:24/km constante com FC média 144, máx 153); pace médio ~6:27/km; tempo decorrido 39:28 |
-| qui 12/11 | z2 | rua | 11 | 1:12:15 | 6:34/km | 147/163 | – | – | Strava 'Corrida ao entardecer' sem descrição (rua, Lisboa: voltas no Jardim do Campo Grande); tipo a confirmar (inferido z2: ritmo constante ~6:34/km, voltas de 1000 m em 6:35–6:41 com FC média 146–149, máx 163; quinta-feira, fora dos dias de corrida do plano); melhores esforços no Strava: 5 km 32:27, 10 km 1:05:18; tempo decorrido 1:12:45 |
 
 ## Intervalados — tiros
 
