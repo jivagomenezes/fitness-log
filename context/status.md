@@ -1,8 +1,8 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-08 22:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-10 08:51. Não editar à mão. O plano está em `plano.md`.
 
-**Hoje:** ter 08/12/2026 · **Bloco 5K:** semana 12 de 13 (início 21/09/2026) · **FC máx:** 192
+**Hoje:** qui 10/12/2026 · **Bloco 5K:** semana 12 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
@@ -12,8 +12,10 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| ter 08/12 (hoje) | 🏃 tempo 8 km, 6:09/km, FC 154 | – |
-| seg 07/12 | descanso / sem registro | – |
+| qui 10/12 (hoje) | descanso / sem registro | – · – · – · 55 ms |
+| qua 09/12 | 🏋️ treino outro (9 séries, 3 exercícios) | – · – · – · 49 ms · 8.1k passos |
+| ter 08/12 | 🏃 tempo 8 km, 6:09/km, FC 154 | – · – · – · 68 ms · 17.7k passos |
+| seg 07/12 | descanso / sem registro | – · – · – · 66 ms · 2.7k passos |
 | dom 06/12 | 🏋️ treino outro (13 séries, 5 exercícios) | – |
 | sáb 05/12 | 🏃 z2 5.04 km, 7:54/km, FC 145; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 48 ms |
 | sex 04/12 | descanso / sem registro | – · – · – · 54 ms · 2.9k passos |
@@ -24,14 +26,12 @@
 | dom 29/11 | 🏃 longao 10.02 km, 6:45/km, FC 148; 🏋️ treino outro (19 séries, 5 exercícios) | – · – · – · 59 ms · 15.4k passos |
 | sáb 28/11 | descanso / sem registro | – · – · – · 63 ms · 3.3k passos |
 | sex 27/11 | descanso / sem registro | – · – · – · 43 ms · 5.0k passos |
-| qui 26/11 | descanso / sem registro | – · – · – · 52 ms · 13.5k passos |
-| qua 25/11 | 🏃 z2 5.02 km, 7:12/km, FC 146; 🏋️ treino outro (19 séries, 6 exercícios) | – · – · – · 63 ms · 11.2k passos |
 
 ## Volume semanal
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 07/12 (atual) | 8 | 1 | – | 0 | 0 | 0 |
+| 07/12 (atual) | 8 | 1 | – | 1 | 9 | 4800 |
 | 30/11 | 15.1 | 2 | – | 2 | 31 | 11776 |
 | 23/11 | 21.1 | 3 | – | 2 | 38 | 15510 |
 | 16/11 | 0 | 0 | – | 0 | 0 | 0 |
@@ -115,6 +115,7 @@
 | outro | costas | Remada Sentada (Máquina) | 10/10 | 50 kg × 13 | 3 | 55 kg × 8 | ↓ |
 | outro | costas | Remada Sentada com Pegada em V (Cabo) | 01/11 | 55 kg × 10 | 3 | 50 kg × 10 | ↑ |
 | outro | costas | Remada Serrote (Halter) | 19/10 | 22.5 kg × 20 | 2 | – |  |
+| outro | costas | Remada na Barra T com Apoio no Peito | 09/12 | 40 kg × 10 | 3 | – |  |
 | outro | gluteo | Cadeira Abdutora (Máquina) | 24/10 | 60 kg × 13 | 3 | 70 kg × 10 | ↓ |
 | outro | lower_back | Extensão Lombar (Hiperextensão com Peso) | 28/10 | PC × 20 | 2 | PC × 13 | ↑ |
 | outro | lower_back | Levantamento Terra (Barra) | 02/11 | 60 kg × 10 | 2 | – |  |
@@ -135,7 +136,7 @@
 | outro | peito | Pullover (Halter) | 19/10 | 17.5 kg × 12 | 3 | – |  |
 | outro | peito | Supino Inclinado (Halter) | 28/10 | 50 kg × 10 | 3 | 45 kg × 12 | ↑ |
 | outro | peito | Supino Inclinado (Máquina Smith) | 25/11 | 60 kg × 19 | 3 | 60 kg × 10 | ↑ |
-| outro | peito | Supino Iso-Lateral (Máquina) | 29/11 | 60 kg × 10 | 4 | 70 kg × 11 | ↓ |
+| outro | peito | Supino Iso-Lateral (Máquina) | 09/12 | 60 kg × 10 | 3 | 60 kg × 10 | → |
 | outro | peito | Supino Reto (Barra) | 11/09 | 65 kg × 9 | 4 | – |  |
 | outro | peito | Supino Reto (Smith) | 01/11 | 60 kg × 10 | 3 | – |  |
 | outro | peito | Supino Reto em Pé | 05/11 | 60 kg × 10 | 3 | 60 kg × 10 | → |
@@ -145,7 +146,7 @@
 | outro | posterior | Levantamento Terra com Pernas Estendidas | 02/11 | 60 kg × 10 | 1 | 45 kg × 10 | ↑ |
 | outro | posterior | Mesa Flexora (Máquina) | 28/10 | 25 kg × 20 | 3 | 25 kg × 20 | → |
 | outro | quadriceps | Agachamento (Barra) | 29/11 | 70 kg × 11 | 3 | 80 kg × 9 | ↓ |
-| outro | quadriceps | Agachamento (Smith) | 11/11 | 70 kg × 10 | 3 | 60 kg × 10 | ↑ |
+| outro | quadriceps | Agachamento (Smith) | 09/12 | 70 kg × 10 | 3 | 70 kg × 10 | → |
 | outro | quadriceps | Cadeira Extensora (Máquina) | 06/12 | 70 kg × 11 | 3 | 65 kg × 12 | ↑ |
 | outro | quadriceps | Cadeira Extensora Unilateral (Máquina) | 22/10 | 30 kg × 24 | 2 | – |  |
 | outro | quadriceps | Leg Press 45º (Máquina) | 10/10 | 70 kg × 14 | 1 | – |  |
@@ -159,7 +160,7 @@
 | outro | triceps | Tríceps na Polia Unilateral (Cabo) | 28/10 | 15 kg × 10 | 4 | 5 kg × 20 | ↑ |
 | outro | triceps | Tríceps na Polia com Corda | 24/10 | 12.5 kg × 15 | 3 | 15 kg × 20 | ↓ |
 
-Séries por grupo muscular (últimos 7 dias): peito 10, biceps 5, triceps 5, posterior 3, ombro 3, quadriceps 3, core 2
+Séries por grupo muscular (últimos 7 dias): peito 13, quadriceps 6, biceps 5, triceps 5, posterior 3, ombro 3, costas 3, core 2
 
 ## Recuperação
 
@@ -168,12 +169,12 @@ Séries por grupo muscular (últimos 7 dias): peito 10, biceps 5, triceps 5, pos
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 54.8 | 56 | 4/26 |
-| FC repouso | 53.7 | 58.6 | 3/23 |
-| sono (h) | 5.5 | 7.1 | 3/22 |
-| sono profundo (h) | 0.9 | 0.7 | 3/22 |
-| sono REM (h) | 1.6 | 1.9 | 3/22 |
-| passos | 8808 | 10068 | 3/23 |
-| kcal ativas | 645 | 723 | 3/23 |
-| kcal em repouso | 1887 | 1868 | 3/23 |
-| VO2máx estimado (Watch) | 47.9 | 50 | 1/2 |
+| HRV noite (ms) | 56.7 | 56.2 | 6/26 |
+| FC repouso | 57 | 57.9 | 4/23 |
+| sono (h) | 7.1 | 6.9 | 4/22 |
+| sono profundo (h) | 0.7 | 0.7 | 4/22 |
+| sono REM (h) | 1.8 | 1.8 | 4/22 |
+| passos | 7841 | 9739 | 4/23 |
+| kcal ativas | 582 | 709 | 4/23 |
+| kcal em repouso | 1842 | 1864 | 4/23 |
+| VO2máx estimado (Watch) | – | 49.3 | 0/3 |
