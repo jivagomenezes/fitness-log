@@ -1,6 +1,6 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-11 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-11 22:50. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** sex 11/12/2026 · **Bloco 5K:** semana 12 de 13 (início 21/09/2026) · **FC máx:** 192
 
@@ -12,8 +12,8 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| sex 11/12 (hoje) | descanso / sem registro | – · – · – · 51 ms |
-| qui 10/12 | descanso / sem registro | – · – · – · 50 ms · 7.8k passos |
+| sex 11/12 (hoje) | descanso / sem registro | – · – · – · 68 ms · 10.9k passos |
+| qui 10/12 | descanso / sem registro | – · – · – · 50 ms · 7.9k passos |
 | qua 09/12 | 🏋️ treino outro (9 séries, 3 exercícios) | – · – · – · 49 ms · 8.4k passos |
 | ter 08/12 | 🏃 tempo 8 km, 6:09/km, FC 154 | – · – · – · 68 ms · 17.7k passos |
 | seg 07/12 | descanso / sem registro | – · – · – · 66 ms · 2.7k passos |
@@ -169,12 +169,12 @@ Séries por grupo muscular (últimos 7 dias): peito 13, quadriceps 6, biceps 5, 
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 55.3 | 56 | 6/26 |
-| FC repouso | 57.5 | 57.9 | 4/23 |
-| sono (h) | 6.9 | 6.9 | 4/22 |
-| sono profundo (h) | 0.6 | 0.7 | 4/22 |
-| sono REM (h) | 1.7 | 1.8 | 4/22 |
-| passos | 9139 | 9554 | 4/23 |
-| kcal ativas | 644 | 701 | 4/23 |
-| kcal em repouso | 1867 | 1858 | 4/23 |
+| HRV noite (ms) | 58.2 | 56 | 6/26 |
+| FC repouso | 56.8 | 57.9 | 5/23 |
+| sono (h) | 7.3 | 6.9 | 5/22 |
+| sono profundo (h) | 0.6 | 0.7 | 5/22 |
+| sono REM (h) | 1.9 | 1.8 | 5/22 |
+| passos | 9520 | 9554 | 5/23 |
+| kcal ativas | 733 | 701 | 5/23 |
+| kcal em repouso | 1870 | 1858 | 5/23 |
 | VO2máx estimado (Watch) | – | 49.3 | 0/3 |
