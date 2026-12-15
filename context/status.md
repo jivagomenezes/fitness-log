@@ -1,11 +1,12 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-14 22:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-15 08:50. Não editar à mão. O plano está em `plano.md`.
 
-**Hoje:** seg 14/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
+**Hoje:** ter 15/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
+- Último registro em 12/12 (3 dias) — pode haver treinos não registrados.
 - Semana de 07/12: 20.0 km, +33% sobre a anterior (15.1 km).
 - Semana de 07/12: só 60% do km em treinos fáceis (alvo ~80%; sem dados de zona).
 
@@ -13,7 +14,8 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| seg 14/12 (hoje) | descanso / sem registro | – |
+| ter 15/12 (hoje) | descanso / sem registro | – |
+| seg 14/12 | descanso / sem registro | – |
 | dom 13/12 | descanso / sem registro | – |
 | sáb 12/12 | 🏃 longao 12.01 km, 6:17/km, FC 145 | – · – · – · 51 ms |
 | sex 11/12 | descanso / sem registro | – · – · – · 68 ms · 10.9k passos |
@@ -26,7 +28,6 @@
 | sex 04/12 | descanso / sem registro | – · – · – · 54 ms · 2.9k passos |
 | qui 03/12 | descanso / sem registro | – · – · – · 61 ms · 10.7k passos |
 | qua 02/12 | 🏃 z2 10.01 km, 6:02/km, FC 148 | – · – · – · 56 ms · 12.8k passos |
-| ter 01/12 | descanso / sem registro | – · – · – · 52 ms |
 
 ## Volume semanal
 
@@ -170,12 +171,12 @@ Séries por grupo muscular (últimos 7 dias): quadriceps 3, costas 3, peito 3
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 57.2 | 55.9 | 5/25 |
-| FC repouso | 56.5 | 57.7 | 4/21 |
-| sono (h) | 7.4 | 6.7 | 4/20 |
-| sono profundo (h) | 0.5 | 0.7 | 4/20 |
-| sono REM (h) | 1.9 | 1.7 | 4/20 |
-| passos | 11222 | 9226 | 4/21 |
-| kcal ativas | 854 | 670 | 4/21 |
-| kcal em repouso | 1870 | 1845 | 4/21 |
+| HRV noite (ms) | 54.5 | 56.1 | 4/25 |
+| FC repouso | 57 | 57.1 | 3/21 |
+| sono (h) | 7.1 | 6.8 | 3/20 |
+| sono profundo (h) | 0.5 | 0.7 | 3/20 |
+| sono REM (h) | 1.9 | 1.7 | 3/20 |
+| passos | 9062 | 9232 | 3/21 |
+| kcal ativas | 770 | 662 | 3/21 |
+| kcal em repouso | 1849 | 1850 | 3/21 |
 | VO2máx estimado (Watch) | – | 49.3 | 0/3 |
