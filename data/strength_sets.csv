@@ -705,3 +705,31 @@ date,workout,exercise,set,set_type,weight_kg,reps,rpe,notes,source_id
 2026-12-09,other,Supino Iso-Lateral (Máquina),1,normal,40,10,,,21288560627
 2026-12-09,other,Supino Iso-Lateral (Máquina),2,normal,60,10,,,21288560627
 2026-12-09,other,Supino Iso-Lateral (Máquina),3,normal,60,10,,,21288560627
+2026-12-15,other,Supino Inclinado (Barra),1,warmup,50,15,,,21357760856
+2026-12-15,other,Supino Inclinado (Barra),2,normal,60,10,,,21357760856
+2026-12-15,other,Supino Inclinado (Barra),3,normal,60,10,,,21357760856
+2026-12-15,other,Supino Inclinado (Barra),4,normal,60,10,,,21357760856
+2026-12-15,other,Crucifixo Declinado (Halter),1,normal,20,14,,,21357760856
+2026-12-15,other,Crucifixo Declinado (Halter),2,normal,20,13,,,21357760856
+2026-12-15,other,Crucifixo Declinado (Halter),3,normal,20,11,,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),1,normal,15,15,,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),2,failure,17.5,6,8,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),3,drop,15,4,,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),4,failure,7.5,14,,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),5,drop,5,10,,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),6,normal,7.5,10,,,21357760856
+2026-12-15,other,Extensão de Tríceps Acima da Cabeça (Cabo),7,normal,5,10,,,21357760856
+2026-12-15,other,Tríceps na Polia,1,normal,15,11,,,21357760856
+2026-12-15,other,Tríceps na Polia,2,normal,15,10,,,21357760856
+2026-12-15,other,Tríceps na Polia,3,normal,15,15,,,21357760856
+2026-12-15,other,Rosca Direta (Halter),1,normal,35,8,,,21357760856
+2026-12-15,other,Rosca Direta (Halter),2,failure,30,7,,,21357760856
+2026-12-15,other,Rosca Direta (Halter),3,drop,25,1,,,21357760856
+2026-12-15,other,Rosca Direta (Halter),4,normal,30,10,9,,21357760856
+2026-12-15,other,Rosca Direta (Halter),5,normal,25,4,,,21357760856
+2026-12-15,other,Remada Serrote (Halter),1,normal,20,20,,,21357760856
+2026-12-15,other,Remada Serrote (Halter),2,normal,25,20,8.5,,21357760856
+2026-12-15,other,Remada Serrote (Halter),3,normal,22.5,20,,,21357760856
+2026-12-15,other,Desenvolvimento de Ombros (Halter),1,normal,40,11,,,21357760856
+2026-12-15,other,Desenvolvimento de Ombros (Halter),2,normal,45,12,8.5,,21357760856
+2026-12-15,other,Desenvolvimento de Ombros (Halter),3,normal,45,10,,,21357760856

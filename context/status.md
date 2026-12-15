@@ -1,12 +1,11 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-15 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-15 22:51. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** ter 15/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
-- Último registro em 12/12 (3 dias) — pode haver treinos não registrados.
 - Semana de 07/12: 20.0 km, +33% sobre a anterior (15.1 km).
 - Semana de 07/12: só 60% do km em treinos fáceis (alvo ~80%; sem dados de zona).
 
@@ -14,7 +13,7 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| ter 15/12 (hoje) | descanso / sem registro | – |
+| ter 15/12 (hoje) | 🏃 regenerativo 3.75 km, 6:44/km, FC 146; 🏋️ treino outro (27 séries, 7 exercícios) | – |
 | seg 14/12 | descanso / sem registro | – |
 | dom 13/12 | descanso / sem registro | – |
 | sáb 12/12 | 🏃 longao 12.01 km, 6:17/km, FC 145 | – · – · – · 51 ms |
@@ -33,7 +32,7 @@
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 14/12 (atual) | 0 | 0 | – | 0 | 0 | 0 |
+| 14/12 (atual) | 3.8 | 1 | – | 1 | 27 | 7465 |
 | 07/12 | 20 | 2 | – | 1 | 9 | 4800 |
 | 30/11 | 15.1 | 2 | – | 2 | 31 | 11776 |
 | 23/11 | 21.1 | 3 | – | 2 | 38 | 15510 |
@@ -55,12 +54,12 @@
 
 | data | tipo | local | km | tempo | pace | FC méd/máx | zonas Z1-2 · Z3 · Z4-5 | RPE | notas |
 |---|---|---|---|---|---|---|---|---|---|
+| ter 15/12 | regenerativo | esteira | 3.75 | 25:14 | 6:44/km | 146/152 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino noturno 18:03); tipo a confirmar (inferido recovery/z2: 3 km + 750 m em ritmo leve, voltas de 1 km em 6:17, 6:47, 6:59 e 750 m em 5:10, FC média 143–148, máx 152); pace médio ~6:44/km; tempo decorrido 25:14 |
 | sáb 12/12 | longao | esteira | 12.01 | 1:15:31 | 6:17/km | 145/156 | – | – | Strava 'Indoor Running' sem descrição (esteira); tipo a confirmar (inferido long: sábado, 12 km contínuos em ritmo leve; 1º km 7:21 com FC média 134, km 2–12 entre 5:37 e 6:41/km com FC média 136–149, máx 156); pace médio ~6:17/km; 1 conquista no Strava; tempo decorrido 1:15:31 |
 | ter 08/12 | tempo | esteira | 8 | 49:09 | 6:09/km | 154/177 | – | – | Strava 'Indoor Running' sem descrição (esteira); tipo a confirmar (inferido tempo: bloco contínuo de 4,06 km em 20:01, ~4:56/km, FC média 168, máx 177; plano previa intervalado na terça); aquecimento 2,01 km em 12:52 (FC média 138), desaquecimento 1,43 km em 11:11 (FC média 150) + 500 m caminhando em 5:05; pace médio ~6:08/km; 1 conquista no Strava; tempo decorrido 49:09 |
 | sáb 05/12 | z2 | esteira | 5.04 | 39:51 | 7:54/km | 145/156 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino da tarde 12:40); tipo a confirmar (inferido z2/recovery: 5 voltas de 1 km em 7:36–8:13 com FC média 144–147, máx 156 no 1º km); pace médio ~7:54/km; tempo decorrido 39:51; seguida de 'Pedalada da tarde' (Ride, 31 min, ignorada) |
 | qua 02/12 | z2 | rua | 10.01 | 1:00:26 | 6:02/km | 148/168 | – | – | Strava 'Corrida ao entardecer' sem descrição (rua, Lisboa: voltas no Jardim do Campo Grande); tipo a confirmar (inferido z2: ritmo constante ~6:02/km, segmentos do Campo Grande com FC média 148–150, máx 168; quarta-feira); melhores esforços no Strava: 5 km 29:03, 10 km 1:01:03 (2 PRs no Strava); tempo decorrido 1:01:20 |
 | dom 29/11 | longao | esteira | 10.02 | 1:07:36 | 6:45/km | 148/170 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino da tarde 15:35); tipo a confirmar (inferido long: domingo = longão no plano; 9,52 km a ~6:51/km com FC média 147, máx 154 + 500 m finais a ~4:52/km com FC média 163, máx 170); pace médio ~6:45/km; tempo decorrido 1:07:36 |
-| qua 25/11 | z2 | esteira | 5.02 | 36:11 | 7:12/km | 146/159 | – | – | Strava 'Indoor Running' sem descrição (esteira), logo depois da academia (Treino noturno 20:18); tipo a confirmar (inferido z2/recovery: 5 voltas de 1 km em 7:01–7:17 com FC média 142–147, máx 159 no 1º km); pace médio ~7:12/km; tempo decorrido 36:11 |
 
 ## Intervalados — tiros
 
@@ -95,13 +94,12 @@
 | A | quadriceps | Agachamento Pêndulo (Máquina) | 04/09 | 30 kg × 10 | 3 | – |  |
 | B | core | Abdominal | 13/09 | PC × 20 | 3 | – |  |
 | B | peito | Crucifixo Reto (Halter) | 21/09 | 25 kg × 10 | 3 | – |  |
-| B | peito | Supino Inclinado (Barra) | 21/09 | 60 kg × 10 | 2 | – |  |
 | B | peito | Supino Reto (Halter) | 21/09 | 50 kg × 7 | 3 | – |  |
 | C | biceps | Rosca Inclinada Sentado (Halter) | 15/09 | 25 kg × 11 | 4 | – |  |
 | C | ombro | Crucifixo Invertido (Halter) | 15/09 | 14 kg × 12 | 3 | – |  |
 | outro | adutor | Cadeira Adutora (Máquina) | 24/10 | 75 kg × 10 | 2 | 50 kg × 10 | ↑ |
 | outro | biceps | Rosca Acima da Cabeça (Cabo) | 04/10 | 30 kg × 6 | 4 | – |  |
-| outro | biceps | Rosca Direta (Halter) | 05/12 | 35 kg × 9 | 5 | 35 kg × 8 | ↑ |
+| outro | biceps | Rosca Direta (Halter) | 15/12 | 35 kg × 8 | 5 | 35 kg × 9 | ↓ |
 | outro | biceps | Rosca Direta (Máquina) | 02/09 | 20 kg × 20 | 3 | – |  |
 | outro | biceps | Rosca Martelo (Cabo) | 22/10 | 17.5 kg × 11 | 2 | – |  |
 | outro | biceps | Rosca Scott (Barra) | 04/10 | 30 kg × 10 | 3 | 25 kg × 15 | ↑ |
@@ -116,7 +114,7 @@
 | outro | costas | Remada Inclinada com Apoio no Peito (Halter) | 04/10 | 40 kg × 15 | 3 | 35 kg × 12 | ↑ |
 | outro | costas | Remada Sentada (Máquina) | 10/10 | 50 kg × 13 | 3 | 55 kg × 8 | ↓ |
 | outro | costas | Remada Sentada com Pegada em V (Cabo) | 01/11 | 55 kg × 10 | 3 | 50 kg × 10 | ↑ |
-| outro | costas | Remada Serrote (Halter) | 19/10 | 22.5 kg × 20 | 2 | – |  |
+| outro | costas | Remada Serrote (Halter) | 15/12 | 25 kg × 20 | 3 | 22.5 kg × 20 | ↑ |
 | outro | costas | Remada na Barra T com Apoio no Peito | 09/12 | 40 kg × 10 | 3 | – |  |
 | outro | gluteo | Cadeira Abdutora (Máquina) | 24/10 | 60 kg × 13 | 3 | 70 kg × 10 | ↓ |
 | outro | lower_back | Extensão Lombar (Hiperextensão com Peso) | 28/10 | PC × 20 | 2 | PC × 13 | ↑ |
@@ -124,7 +122,7 @@
 | outro | ombro | Crucifixo Invertido (Máquina) | 24/10 | 15 kg × 12 | 1 | 20 kg × 10 | ↓ |
 | outro | ombro | Desenvolvimento (Halter) | 19/10 | 40 kg × 11 | 3 | 35 kg × 10 | ↑ |
 | outro | ombro | Desenvolvimento (Máquina Smith) | 11/11 | 40 kg × 10 | 3 | – |  |
-| outro | ombro | Desenvolvimento de Ombros (Halter) | 05/12 | 45 kg × 11 | 3 | 50 kg × 8 | ↓ |
+| outro | ombro | Desenvolvimento de Ombros (Halter) | 15/12 | 45 kg × 12 | 3 | 45 kg × 11 | ↑ |
 | outro | ombro | Desenvolvimento de Ombros Sentado (Máquina) | 29/11 | 70 kg × 10 | 3 | 45 kg × 10 | ↑ |
 | outro | ombro | Elevação Lateral (Cabo) | 02/11 | 7.5 kg × 15 | 5 | 15 kg × 20 | ↓ |
 | outro | ombro | Elevação Lateral (Halter) | 05/11 | 20 kg × 20 | 3 | 20 kg × 16 | ↑ |
@@ -133,9 +131,11 @@
 | outro | peito | Crossover na Polia | 06/12 | 50 kg × 10 | 2 | 30 kg × 10 | ↑ |
 | outro | peito | Crucifixo (Máquina) | 06/12 | 50 kg × 11 | 3 | 30 kg × 11 | ↑ |
 | outro | peito | Crucifixo Baixo (Cabo) | 25/11 | 25 kg × 10 | 3 | 15 kg × 12 | ↑ |
+| outro | peito | Crucifixo Declinado (Halter) | 15/12 | 20 kg × 14 | 3 | – |  |
 | outro | peito | Crucifixo Inclinado (Halter) | 05/11 | 20 kg × 11 | 3 | 20 kg × 9 | ↑ |
 | outro | peito | Peito na Paralela | 06/12 | PC × 10 | 3 | – |  |
 | outro | peito | Pullover (Halter) | 19/10 | 17.5 kg × 12 | 3 | – |  |
+| outro | peito | Supino Inclinado (Barra) | 15/12 | 60 kg × 10 | 3 | 60 kg × 10 | → |
 | outro | peito | Supino Inclinado (Halter) | 28/10 | 50 kg × 10 | 3 | 45 kg × 12 | ↑ |
 | outro | peito | Supino Inclinado (Máquina Smith) | 25/11 | 60 kg × 19 | 3 | 60 kg × 10 | ↑ |
 | outro | peito | Supino Iso-Lateral (Máquina) | 09/12 | 60 kg × 10 | 3 | 60 kg × 10 | → |
@@ -155,14 +155,15 @@
 | outro | quadriceps | Leg Press Unilateral (Máquina) | 10/10 | 55 kg × 20 | 2 | – |  |
 | outro | triceps | Extensão de Tríceps (Corda) | 28/09 | 21 kg × 10 | 3 | – |  |
 | outro | triceps | Extensão de Tríceps (Máquina) | 07/10 | 40 kg × 13 | 3 | 45 kg × 10 | ↓ |
-| outro | triceps | Extensão de Tríceps Acima da Cabeça (Cabo) | 25/11 | 10 kg × 20 | 4 | 7.5 kg × 30 | ↑ |
+| outro | triceps | Extensão de Tríceps Acima da Cabeça (Cabo) | 15/12 | 17.5 kg × 6 | 7 | 10 kg × 20 | ↑ |
 | outro | triceps | Extensão de Tríceps Unilateral (Halter) | 05/12 | 12 kg × 14 | 5 | 10 kg × 18 | ↑ |
 | outro | triceps | Tríceps Coice (Cabo) | 19/10 | 5 kg × 20 | 2 | 5 kg × 20 | → |
 | outro | triceps | Tríceps Coice (Halter) | 07/10 | 8 kg × 20 | 3 | – |  |
+| outro | triceps | Tríceps na Polia | 15/12 | 15 kg × 15 | 3 | – |  |
 | outro | triceps | Tríceps na Polia Unilateral (Cabo) | 28/10 | 15 kg × 10 | 4 | 5 kg × 20 | ↑ |
 | outro | triceps | Tríceps na Polia com Corda | 24/10 | 12.5 kg × 15 | 3 | 15 kg × 20 | ↓ |
 
-Séries por grupo muscular (últimos 7 dias): quadriceps 3, costas 3, peito 3
+Séries por grupo muscular (últimos 7 dias): triceps 10, peito 9, costas 6, biceps 5, quadriceps 3, ombro 3
 
 ## Recuperação
 
