@@ -1,6 +1,6 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-17 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-17 22:50. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** qui 17/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
 
