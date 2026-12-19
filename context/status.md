@@ -1,8 +1,8 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-18 08:51. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-19 08:50. Não editar à mão. O plano está em `plano.md`.
 
-**Hoje:** sex 18/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
+**Hoje:** sáb 19/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
@@ -13,7 +13,8 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| sex 18/12 (hoje) | descanso / sem registro | – |
+| sáb 19/12 (hoje) | descanso / sem registro | – |
+| sex 18/12 | descanso / sem registro | – |
 | qui 17/12 | 🏃 z2 6.01 km, 6:35/km, FC 150 | – |
 | qua 16/12 | descanso / sem registro | – |
 | ter 15/12 | 🏃 regenerativo 3.75 km, 6:44/km, FC 146; 🏋️ treino outro (27 séries, 7 exercícios) | – |
@@ -26,7 +27,6 @@
 | ter 08/12 | 🏃 tempo 8 km, 6:09/km, FC 154 | – · – · – · 68 ms · 17.7k passos |
 | seg 07/12 | descanso / sem registro | – · – · – · 66 ms · 2.7k passos |
 | dom 06/12 | 🏋️ treino outro (13 séries, 5 exercícios) | – |
-| sáb 05/12 | 🏃 z2 5.04 km, 7:54/km, FC 145; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 48 ms |
 
 ## Volume semanal
 
@@ -172,12 +172,12 @@ Séries por grupo muscular (últimos 7 dias): triceps 10, peito 6, biceps 5, cos
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 51 | 56.5 | 1/25 |
-| FC repouso | – | 56.7 | 0/22 |
-| sono (h) | – | 6.9 | 0/21 |
-| sono profundo (h) | – | 0.7 | 0/21 |
-| sono REM (h) | – | 1.8 | 0/21 |
-| passos | – | 8539.9 | 0/22 |
-| kcal ativas | – | 624.8 | 0/22 |
-| kcal em repouso | – | 1838.4 | 0/22 |
+| HRV noite (ms) | – | 55.8 | 0/25 |
+| FC repouso | – | 56.8 | 0/21 |
+| sono (h) | – | 6.8 | 0/20 |
+| sono profundo (h) | – | 0.7 | 0/20 |
+| sono REM (h) | – | 1.7 | 0/20 |
+| passos | – | 8814.6 | 0/21 |
+| kcal ativas | – | 642.6 | 0/21 |
+| kcal em repouso | – | 1844.1 | 0/21 |
 | VO2máx estimado (Watch) | – | 49 | 0/2 |
