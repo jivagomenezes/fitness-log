@@ -1,20 +1,20 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-21 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-21 22:50. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** seg 21/12/2026 · **Bloco 5K:** semana 14 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
-- Nenhum.
+- FC de repouso 7d (62) ≥ 3 bpm acima da base (57).
 
 ## Últimos 14 dias
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| seg 21/12 (hoje) | descanso / sem registro | – |
-| dom 20/12 | 🏃 longao 12.08 km, 6:22/km, FC 144; 🏋️ treino outro (18 séries, 5 exercícios) | – |
-| sáb 19/12 | descanso / sem registro | – |
+| seg 21/12 (hoje) | descanso / sem registro | – · – · – · 59 ms · 6.3k passos |
+| dom 20/12 | 🏃 longao 12.08 km, 6:22/km, FC 144; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 51 ms · 23.6k passos |
+| sáb 19/12 | descanso / sem registro | – · – · – · 56 ms · 8.6k passos |
 | sex 18/12 | descanso / sem registro | – |
 | qui 17/12 | 🏃 z2 6.01 km, 6:35/km, FC 150 | – |
 | qua 16/12 | descanso / sem registro | – |
@@ -171,12 +171,12 @@ Séries por grupo muscular (últimos 7 dias): triceps 14, biceps 10, peito 9, om
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | – | 55.5 | 0/24 |
-| FC repouso | – | 56.8 | 0/21 |
-| sono (h) | – | 6.8 | 0/20 |
-| sono profundo (h) | – | 0.7 | 0/20 |
-| sono REM (h) | – | 1.7 | 0/20 |
-| passos | – | 8814.6 | 0/21 |
-| kcal ativas | – | 642.6 | 0/21 |
-| kcal em repouso | – | 1844.1 | 0/21 |
-| VO2máx estimado (Watch) | – | 49 | 0/2 |
+| HRV noite (ms) | 55.3 | 55.5 | 3/24 |
+| FC repouso | 62.3 | 56.8 | 3/21 |
+| sono (h) | 8.5 | 6.8 | 3/20 |
+| sono profundo (h) | 0.7 | 0.7 | 3/20 |
+| sono REM (h) | 2.5 | 1.7 | 3/20 |
+| passos | 12796 | 8815 | 3/21 |
+| kcal ativas | 857 | 643 | 3/21 |
+| kcal em repouso | 1865 | 1844 | 3/21 |
+| VO2máx estimado (Watch) | 47.5 | 49 | 1/2 |
