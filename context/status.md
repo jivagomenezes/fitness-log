@@ -1,19 +1,19 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-20 22:51. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-21 08:50. Não editar à mão. O plano está em `plano.md`.
 
-**Hoje:** dom 20/12/2026 · **Bloco 5K:** semana 13 de 13 (início 21/09/2026) · **FC máx:** 192
+**Hoje:** seg 21/12/2026 · **Bloco 5K:** semana 14 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
-- Semana de 07/12: 20.0 km, +33% sobre a anterior (15.1 km).
-- Semana de 07/12: só 60% do km em treinos fáceis (alvo ~80%; sem dados de zona).
+- Nenhum.
 
 ## Últimos 14 dias
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| dom 20/12 (hoje) | 🏃 longao 12.08 km, 6:22/km, FC 144; 🏋️ treino outro (18 séries, 5 exercícios) | – |
+| seg 21/12 (hoje) | descanso / sem registro | – |
+| dom 20/12 | 🏃 longao 12.08 km, 6:22/km, FC 144; 🏋️ treino outro (18 séries, 5 exercícios) | – |
 | sáb 19/12 | descanso / sem registro | – |
 | sex 18/12 | descanso / sem registro | – |
 | qui 17/12 | 🏃 z2 6.01 km, 6:35/km, FC 150 | – |
@@ -26,18 +26,17 @@
 | qui 10/12 | descanso / sem registro | – · – · – · 50 ms · 7.9k passos |
 | qua 09/12 | 🏋️ treino outro (9 séries, 3 exercícios) | – · – · – · 49 ms · 8.4k passos |
 | ter 08/12 | 🏃 tempo 8 km, 6:09/km, FC 154 | – · – · – · 68 ms · 17.7k passos |
-| seg 07/12 | descanso / sem registro | – · – · – · 66 ms · 2.7k passos |
 
 ## Volume semanal
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 14/12 (atual) | 21.8 | 3 | – | 2 | 45 | 13085 |
+| 21/12 (atual) | 0 | 0 | – | 0 | 0 | 0 |
+| 14/12 | 21.8 | 3 | – | 2 | 45 | 13085 |
 | 07/12 | 20 | 2 | – | 1 | 9 | 4800 |
 | 30/11 | 15.1 | 2 | – | 2 | 31 | 11776 |
 | 23/11 | 21.1 | 3 | – | 2 | 38 | 15510 |
 | 16/11 | 0 | 0 | – | 0 | 0 | 0 |
-| 09/11 | 21 | 2 | – | 1 | 25 | 9245 |
 
 ## Provas e recordes
 
