@@ -1,6 +1,6 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-22 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-22 22:51. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** ter 22/12/2026 · **Bloco 5K:** semana 14 de 13 (início 21/09/2026) · **FC máx:** 192
 
@@ -12,7 +12,7 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| ter 22/12 (hoje) | descanso / sem registro | – · – · – · 54 ms |
+| ter 22/12 (hoje) | 🏋️ treino outro (17 séries, 6 exercícios) | – · – · – · 62 ms · 11.0k passos |
 | seg 21/12 | descanso / sem registro | – · – · – · 59 ms · 6.3k passos |
 | dom 20/12 | 🏃 longao 12.08 km, 6:22/km, FC 144; 🏋️ treino outro (18 séries, 5 exercícios) | – · – · – · 51 ms · 23.6k passos |
 | sáb 19/12 | descanso / sem registro | – · – · – · 56 ms · 8.6k passos |
@@ -31,7 +31,7 @@
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 21/12 (atual) | 0 | 0 | – | 0 | 0 | 0 |
+| 21/12 (atual) | 0 | 0 | – | 1 | 17 | 7730 |
 | 14/12 | 21.8 | 3 | – | 2 | 45 | 13085 |
 | 07/12 | 20 | 2 | – | 1 | 9 | 4800 |
 | 30/11 | 15.1 | 2 | – | 2 | 31 | 11776 |
@@ -98,7 +98,7 @@
 | C | ombro | Crucifixo Invertido (Halter) | 15/09 | 14 kg × 12 | 3 | – |  |
 | outro | adutor | Cadeira Adutora (Máquina) | 24/10 | 75 kg × 10 | 2 | 50 kg × 10 | ↑ |
 | outro | biceps | Rosca Acima da Cabeça (Cabo) | 04/10 | 30 kg × 6 | 4 | – |  |
-| outro | biceps | Rosca Direta (Halter) | 20/12 | 35 kg × 6 | 5 | 35 kg × 8 | ↓ |
+| outro | biceps | Rosca Direta (Halter) | 22/12 | 35 kg × 4 | 2 | 35 kg × 6 | ↓ |
 | outro | biceps | Rosca Direta (Máquina) | 02/09 | 20 kg × 20 | 3 | – |  |
 | outro | biceps | Rosca Martelo (Cabo) | 22/10 | 17.5 kg × 11 | 2 | – |  |
 | outro | biceps | Rosca Scott (Barra) | 04/10 | 30 kg × 10 | 3 | 25 kg × 15 | ↑ |
@@ -106,7 +106,7 @@
 | outro | biceps | Rosca Scott (Máquina) | 10/10 | 30 kg × 9 | 3 | 30 kg × 10 | ↓ |
 | outro | core | Abdominal (Máquina) | 06/12 | 45 kg × 13 | 2 | 45 kg × 12 | ↑ |
 | outro | core | Abdominal na Polia (Corda) | 02/11 | 27.5 kg × 13 | 3 | – |  |
-| outro | costas | Puxada Alta (Cabo) | 29/11 | 65 kg × 6 | 4 | 55 kg × 11 | ↑ |
+| outro | costas | Puxada Alta (Cabo) | 22/12 | 45 kg × 12 | 3 | 65 kg × 6 | ↓ |
 | outro | costas | Puxada Alta - Pegada Fechada (Cabo) | 10/10 | 50 kg × 10 | 2 | 55 kg × 10 | ↓ |
 | outro | costas | Puxada com Corda e Braços Estendidos (Cabo) | 02/11 | 27.5 kg × 11 | 3 | 25 kg × 10 | ↑ |
 | outro | costas | Remada Alta Iso-Lateral (Máquina) | 22/10 | 50 kg × 11 | 3 | – |  |
@@ -128,7 +128,7 @@
 | outro | ombro | Elevação Lateral (Máquina) | 01/11 | 25 kg × 8 | 4 | 20 kg × 12 | ↑ |
 | outro | ombro | Face Pull | 04/10 | 17.5 kg × 20 | 3 | 15 kg × 10 | ↑ |
 | outro | peito | Crossover na Polia | 06/12 | 50 kg × 10 | 2 | 30 kg × 10 | ↑ |
-| outro | peito | Crucifixo (Máquina) | 06/12 | 50 kg × 11 | 3 | 30 kg × 11 | ↑ |
+| outro | peito | Crucifixo (Máquina) | 22/12 | 35 kg × 12 | 3 | 50 kg × 11 | ↓ |
 | outro | peito | Crucifixo Baixo (Cabo) | 25/11 | 25 kg × 10 | 3 | 15 kg × 12 | ↑ |
 | outro | peito | Crucifixo Declinado (Halter) | 15/12 | 20 kg × 14 | 3 | – |  |
 | outro | peito | Crucifixo Inclinado (Halter) | 05/11 | 20 kg × 11 | 3 | 20 kg × 9 | ↑ |
@@ -147,12 +147,12 @@
 | outro | posterior | Levantamento Terra com Pernas Estendidas | 02/11 | 60 kg × 10 | 1 | 45 kg × 10 | ↑ |
 | outro | posterior | Mesa Flexora (Máquina) | 28/10 | 25 kg × 20 | 3 | 25 kg × 20 | → |
 | outro | quadriceps | Agachamento (Barra) | 29/11 | 70 kg × 11 | 3 | 80 kg × 9 | ↓ |
-| outro | quadriceps | Agachamento (Smith) | 09/12 | 70 kg × 10 | 3 | 70 kg × 10 | → |
-| outro | quadriceps | Cadeira Extensora (Máquina) | 06/12 | 70 kg × 11 | 3 | 65 kg × 12 | ↑ |
+| outro | quadriceps | Agachamento (Smith) | 22/12 | 70 kg × 10 | 3 | 70 kg × 10 | → |
+| outro | quadriceps | Cadeira Extensora (Máquina) | 22/12 | 35 kg × 20 | 3 | 70 kg × 11 | ↓ |
 | outro | quadriceps | Cadeira Extensora Unilateral (Máquina) | 22/10 | 30 kg × 24 | 2 | – |  |
 | outro | quadriceps | Leg Press 45º (Máquina) | 10/10 | 70 kg × 14 | 1 | – |  |
 | outro | quadriceps | Leg Press Unilateral (Máquina) | 10/10 | 55 kg × 20 | 2 | – |  |
-| outro | triceps | Extensão de Tríceps (Corda) | 28/09 | 21 kg × 10 | 3 | – |  |
+| outro | triceps | Extensão de Tríceps (Corda) | 22/12 | 15 kg × 22 | 3 | 21 kg × 10 | ↓ |
 | outro | triceps | Extensão de Tríceps (Máquina) | 07/10 | 40 kg × 13 | 3 | 45 kg × 10 | ↓ |
 | outro | triceps | Extensão de Tríceps Acima da Cabeça (Cabo) | 20/12 | 17.5 kg × 9 | 4 | 17.5 kg × 6 | ↑ |
 | outro | triceps | Extensão de Tríceps Unilateral (Halter) | 05/12 | 12 kg × 14 | 5 | 10 kg × 18 | ↑ |
@@ -162,7 +162,7 @@
 | outro | triceps | Tríceps na Polia Unilateral (Cabo) | 28/10 | 15 kg × 10 | 4 | 5 kg × 20 | ↑ |
 | outro | triceps | Tríceps na Polia com Corda | 24/10 | 12.5 kg × 15 | 3 | 15 kg × 20 | ↓ |
 
-Séries por grupo muscular (últimos 7 dias): ombro 6, biceps 5, triceps 4, peito 3
+Séries por grupo muscular (últimos 7 dias): triceps 7, biceps 7, peito 6, ombro 6, quadriceps 6, costas 3
 
 ## Recuperação
 
@@ -171,12 +171,12 @@ Séries por grupo muscular (últimos 7 dias): ombro 6, biceps 5, triceps 4, peit
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 55 | 55.4 | 4/23 |
-| FC repouso | 62.3 | 56.7 | 3/20 |
-| sono (h) | 8.5 | 6.8 | 3/19 |
-| sono profundo (h) | 0.7 | 0.7 | 3/19 |
-| sono REM (h) | 2.5 | 1.7 | 3/19 |
-| passos | 12796 | 8626 | 3/20 |
-| kcal ativas | 857 | 637 | 3/20 |
-| kcal em repouso | 1865 | 1837 | 3/20 |
-| VO2máx estimado (Watch) | 47.5 | 47.9 | 1/1 |
+| HRV noite (ms) | 57 | 55.4 | 4/23 |
+| FC repouso | 61.5 | 56.7 | 4/20 |
+| sono (h) | 7.9 | 6.8 | 4/19 |
+| sono profundo (h) | 0.7 | 0.7 | 4/19 |
+| sono REM (h) | 2.2 | 1.7 | 4/19 |
+| passos | 12343 | 8626 | 4/20 |
+| kcal ativas | 1009 | 637 | 4/20 |
+| kcal em repouso | 1884 | 1837 | 4/20 |
+| VO2máx estimado (Watch) | 47.1 | 47.9 | 2/1 |

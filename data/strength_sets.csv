@@ -751,3 +751,20 @@ date,workout,exercise,set,set_type,weight_kg,reps,rpe,notes,source_id
 2026-12-20,other,Desenvolvimento de Ombros (Halter),1,normal,45,10,,,21411622715
 2026-12-20,other,Desenvolvimento de Ombros (Halter),2,normal,45,10,,,21411622715
 2026-12-20,other,Desenvolvimento de Ombros (Halter),3,normal,45,10,,,21411622715
+2026-12-22,other,Puxada Alta (Cabo),1,normal,35,10,,,21435616751
+2026-12-22,other,Puxada Alta (Cabo),2,failure,45,12,,,21435616751
+2026-12-22,other,Puxada Alta (Cabo),3,drop,45,11,,,21435616751
+2026-12-22,other,Extensão de Tríceps (Corda),1,normal,15,20,,,21435616751
+2026-12-22,other,Extensão de Tríceps (Corda),2,failure,15,20,,,21435616751
+2026-12-22,other,Extensão de Tríceps (Corda),3,failure,15,22,,,21435616751
+2026-12-22,other,Rosca Direta (Halter),1,normal,35,4,,,21435616751
+2026-12-22,other,Rosca Direta (Halter),2,drop,30,2,,,21435616751
+2026-12-22,other,Agachamento (Smith),1,normal,60,11,,,21435616751
+2026-12-22,other,Agachamento (Smith),2,normal,70,10,,,21435616751
+2026-12-22,other,Agachamento (Smith),3,normal,70,10,,,21435616751
+2026-12-22,other,Cadeira Extensora (Máquina),1,normal,30,20,,,21435616751
+2026-12-22,other,Cadeira Extensora (Máquina),2,normal,30,20,,,21435616751
+2026-12-22,other,Cadeira Extensora (Máquina),3,normal,35,20,,,21435616751
+2026-12-22,other,Crucifixo (Máquina),1,normal,25,18,,,21435616751
+2026-12-22,other,Crucifixo (Máquina),2,normal,35,12,,,21435616751
+2026-12-22,other,Crucifixo (Máquina),3,normal,35,11,,,21435616751
