@@ -1,20 +1,20 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-27 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-27 22:50. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** dom 27/12/2026 · **Bloco 5K:** semana 14 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
-- Último registro em 23/12 (4 dias) — pode haver treinos não registrados.
+- FC de repouso 7d (64) ≥ 3 bpm acima da base (57).
 
 ## Últimos 14 dias
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| dom 27/12 (hoje) | descanso / sem registro | – |
-| sáb 26/12 | descanso / sem registro | – |
-| sex 25/12 | descanso / sem registro | – |
+| dom 27/12 (hoje) | descanso / sem registro | – · – · – · 53 ms · 5.3k passos |
+| sáb 26/12 | descanso / sem registro | – · – · – · 56 ms · 22.6k passos |
+| sex 25/12 | descanso / sem registro | – · – · – · 40 ms · 8.8k passos |
 | qui 24/12 | descanso / sem registro | – |
 | qua 23/12 | descanso / sem registro | – · – · – · 60 ms |
 | ter 22/12 | 🏋️ treino outro (17 séries, 6 exercícios) | – · – · – · 62 ms · 11.0k passos |
@@ -171,12 +171,12 @@ Séries por grupo muscular (últimos 7 dias): quadriceps 6, costas 3, triceps 3,
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 60.3 | 55.5 | 3/21 |
-| FC repouso | 61 | 56.9 | 2/18 |
-| sono (h) | 7.5 | 7 | 2/18 |
-| sono profundo (h) | 0.7 | 0.8 | 2/18 |
-| sono REM (h) | 2.1 | 1.8 | 2/18 |
-| passos | 8621 | 10043 | 2/18 |
-| kcal ativas | 924 | 743 | 2/18 |
-| kcal em repouso | 1830 | 1898 | 2/18 |
-| VO2máx estimado (Watch) | 46.7 | 47.7 | 1/2 |
+| HRV noite (ms) | 55 | 55.5 | 6/21 |
+| FC repouso | 63.6 | 56.9 | 5/18 |
+| sono (h) | 8.1 | 7 | 5/18 |
+| sono profundo (h) | 0.7 | 0.8 | 5/18 |
+| sono REM (h) | 2.4 | 1.8 | 5/18 |
+| passos | 10808 | 10043 | 5/18 |
+| kcal ativas | 820 | 743 | 5/18 |
+| kcal em repouso | 1859 | 1898 | 5/18 |
+| VO2máx estimado (Watch) | 47.1 | 47.7 | 2/2 |
