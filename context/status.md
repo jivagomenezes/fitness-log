@@ -1,18 +1,19 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-27 22:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-28 22:51. Não editar à mão. O plano está em `plano.md`.
 
-**Hoje:** dom 27/12/2026 · **Bloco 5K:** semana 14 de 13 (início 21/09/2026) · **FC máx:** 192
+**Hoje:** seg 28/12/2026 · **Bloco 5K:** semana 15 de 13 (início 21/09/2026) · **FC máx:** 192
 
 ## Alertas
 
-- FC de repouso 7d (64) ≥ 3 bpm acima da base (57).
+- FC de repouso 7d (64) ≥ 3 bpm acima da base (58).
 
 ## Últimos 14 dias
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| dom 27/12 (hoje) | descanso / sem registro | – · – · – · 53 ms · 5.3k passos |
+| seg 28/12 (hoje) | 🏋️ treino C (6 séries, 2 exercícios) | – · – · – · 49 ms |
+| dom 27/12 | descanso / sem registro | – · – · – · 53 ms · 5.3k passos |
 | sáb 26/12 | descanso / sem registro | – · – · – · 56 ms · 22.6k passos |
 | sex 25/12 | descanso / sem registro | – · – · – · 40 ms · 8.8k passos |
 | qui 24/12 | descanso / sem registro | – |
@@ -25,18 +26,17 @@
 | qui 17/12 | 🏃 z2 6.01 km, 6:35/km, FC 150 | – |
 | qua 16/12 | descanso / sem registro | – |
 | ter 15/12 | 🏃 regenerativo 3.75 km, 6:44/km, FC 146; 🏋️ treino outro (27 séries, 7 exercícios) | – |
-| seg 14/12 | descanso / sem registro | – |
 
 ## Volume semanal
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 21/12 (atual) | 0 | 0 | – | 1 | 17 | 7730 |
+| 28/12 (atual) | 0 | 0 | – | 1 | 6 | 3065 |
+| 21/12 | 0 | 0 | – | 1 | 17 | 7730 |
 | 14/12 | 21.8 | 3 | – | 2 | 45 | 13085 |
 | 07/12 | 20 | 2 | – | 1 | 9 | 4800 |
 | 30/11 | 15.1 | 2 | – | 2 | 31 | 11776 |
 | 23/11 | 21.1 | 3 | – | 2 | 38 | 15510 |
-| 16/11 | 0 | 0 | – | 0 | 0 | 0 |
 
 ## Provas e recordes
 
@@ -95,6 +95,8 @@
 | B | peito | Crucifixo Reto (Halter) | 21/09 | 25 kg × 10 | 3 | – |  |
 | B | peito | Supino Reto (Halter) | 21/09 | 50 kg × 7 | 3 | – |  |
 | C | biceps | Rosca Inclinada Sentado (Halter) | 15/09 | 25 kg × 11 | 4 | – |  |
+| C | costas | Puxada Alta (Cabo) | 28/12 | 45 kg × 12 | 3 | 45 kg × 12 | → |
+| C | costas | Remada Inclinada com Apoio no Peito (Halter) | 28/12 | 40 kg × 15 | 3 | 40 kg × 15 | → |
 | C | ombro | Crucifixo Invertido (Halter) | 15/09 | 14 kg × 12 | 3 | – |  |
 | outro | adutor | Cadeira Adutora (Máquina) | 24/10 | 75 kg × 10 | 2 | 50 kg × 10 | ↑ |
 | outro | biceps | Rosca Acima da Cabeça (Cabo) | 04/10 | 30 kg × 6 | 4 | – |  |
@@ -106,11 +108,9 @@
 | outro | biceps | Rosca Scott (Máquina) | 10/10 | 30 kg × 9 | 3 | 30 kg × 10 | ↓ |
 | outro | core | Abdominal (Máquina) | 06/12 | 45 kg × 13 | 2 | 45 kg × 12 | ↑ |
 | outro | core | Abdominal na Polia (Corda) | 02/11 | 27.5 kg × 13 | 3 | – |  |
-| outro | costas | Puxada Alta (Cabo) | 22/12 | 45 kg × 12 | 3 | 65 kg × 6 | ↓ |
 | outro | costas | Puxada Alta - Pegada Fechada (Cabo) | 10/10 | 50 kg × 10 | 2 | 55 kg × 10 | ↓ |
 | outro | costas | Puxada com Corda e Braços Estendidos (Cabo) | 02/11 | 27.5 kg × 11 | 3 | 25 kg × 10 | ↑ |
 | outro | costas | Remada Alta Iso-Lateral (Máquina) | 22/10 | 50 kg × 11 | 3 | – |  |
-| outro | costas | Remada Inclinada com Apoio no Peito (Halter) | 04/10 | 40 kg × 15 | 3 | 35 kg × 12 | ↑ |
 | outro | costas | Remada Sentada (Máquina) | 10/10 | 50 kg × 13 | 3 | 55 kg × 8 | ↓ |
 | outro | costas | Remada Sentada com Pegada em V (Cabo) | 01/11 | 55 kg × 10 | 3 | 50 kg × 10 | ↑ |
 | outro | costas | Remada Serrote (Halter) | 15/12 | 25 kg × 20 | 3 | 22.5 kg × 20 | ↑ |
@@ -162,7 +162,7 @@
 | outro | triceps | Tríceps na Polia Unilateral (Cabo) | 28/10 | 15 kg × 10 | 4 | 5 kg × 20 | ↑ |
 | outro | triceps | Tríceps na Polia com Corda | 24/10 | 12.5 kg × 15 | 3 | 15 kg × 20 | ↓ |
 
-Séries por grupo muscular (últimos 7 dias): quadriceps 6, costas 3, triceps 3, peito 3, biceps 2
+Séries por grupo muscular (últimos 7 dias): costas 9, quadriceps 6, triceps 3, peito 3, biceps 2
 
 ## Recuperação
 
@@ -171,12 +171,12 @@ Séries por grupo muscular (últimos 7 dias): quadriceps 6, costas 3, triceps 3,
 | recuperação Bevel (%) | – | – | 0/0 |
 | esforço Bevel (%) | – | – | 0/0 |
 | sono Bevel (%) | – | – | 0/0 |
-| HRV noite (ms) | 55 | 55.5 | 6/21 |
-| FC repouso | 63.6 | 56.9 | 5/18 |
-| sono (h) | 8.1 | 7 | 5/18 |
-| sono profundo (h) | 0.7 | 0.8 | 5/18 |
-| sono REM (h) | 2.4 | 1.8 | 5/18 |
-| passos | 10808 | 10043 | 5/18 |
-| kcal ativas | 820 | 743 | 5/18 |
-| kcal em repouso | 1859 | 1898 | 5/18 |
+| HRV noite (ms) | 53.3 | 56 | 6/21 |
+| FC repouso | 63.8 | 57.7 | 4/18 |
+| sono (h) | 7.9 | 7.2 | 4/18 |
+| sono profundo (h) | 0.7 | 0.8 | 4/18 |
+| sono REM (h) | 2.3 | 1.9 | 4/18 |
+| passos | 11946 | 9696 | 4/18 |
+| kcal ativas | 925 | 715 | 4/18 |
+| kcal em repouso | 1866 | 1891 | 4/18 |
 | VO2máx estimado (Watch) | 47.1 | 47.7 | 2/2 |

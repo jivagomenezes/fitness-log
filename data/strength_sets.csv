@@ -768,3 +768,9 @@ date,workout,exercise,set,set_type,weight_kg,reps,rpe,notes,source_id
 2026-12-22,other,Crucifixo (Máquina),1,normal,25,18,,,21435616751
 2026-12-22,other,Crucifixo (Máquina),2,normal,35,12,,,21435616751
 2026-12-22,other,Crucifixo (Máquina),3,normal,35,11,,,21435616751
+2026-12-28,C,Puxada Alta (Cabo),1,normal,35,10,,,21500316238
+2026-12-28,C,Puxada Alta (Cabo),2,failure,45,12,,,21500316238
+2026-12-28,C,Puxada Alta (Cabo),3,drop,45,11,,,21500316238
+2026-12-28,C,Remada Inclinada com Apoio no Peito (Halter),1,normal,40,13,,,21500316238
+2026-12-28,C,Remada Inclinada com Apoio no Peito (Halter),2,normal,40,14,,,21500316238
+2026-12-28,C,Remada Inclinada com Apoio no Peito (Halter),3,normal,40,15,,,21500316238
