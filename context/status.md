@@ -1,6 +1,6 @@
 # Estado atual — fitness_log
 
-> Gerado automaticamente por `scripts/build_status.py` em 2026-12-31 08:50. Não editar à mão. O plano está em `plano.md`.
+> Gerado automaticamente por `scripts/build_status.py` em 2026-12-31 22:50. Não editar à mão. O plano está em `plano.md`.
 
 **Hoje:** qui 31/12/2026 · **Bloco 5K:** semana 15 de 13 (início 21/09/2026) · **FC máx:** 192
 
@@ -12,7 +12,7 @@
 
 | dia | atividades | recup. · esforço · sono (Bevel) · HRV · passos |
 |---|---|---|
-| qui 31/12 (hoje) | descanso / sem registro | – · – · – · 43 ms |
+| qui 31/12 (hoje) | 🏋️ treino outro (14 séries, 5 exercícios) | – · – · – · 43 ms |
 | qua 30/12 | 🏃 regenerativo 0.66 km, 7:36/km, FC 107; 🏃 z2 5.2 km, 5:59/km, FC 140 | – · – · – · 57 ms · 13.1k passos |
 | ter 29/12 | descanso / sem registro | – · – · – · 57 ms · 12.4k passos |
 | seg 28/12 | 🏋️ treino C (6 séries, 2 exercícios) | – · – · – · 61 ms · 8.8k passos |
@@ -31,7 +31,7 @@
 
 | semana (seg) | km | corridas | % tempo Z1–2 (FC) | sessões academia | séries | tonelagem (kg) |
 |---|---|---|---|---|---|---|
-| 28/12 (atual) | 5.9 | 2 | – | 1 | 6 | 3065 |
+| 28/12 (atual) | 5.9 | 2 | – | 2 | 20 | 9888 |
 | 21/12 | 0 | 0 | – | 1 | 17 | 7730 |
 | 14/12 | 21.8 | 3 | – | 2 | 45 | 13085 |
 | 07/12 | 20 | 2 | – | 1 | 9 | 4800 |
@@ -100,7 +100,7 @@
 | C | ombro | Crucifixo Invertido (Halter) | 15/09 | 14 kg × 12 | 3 | – |  |
 | outro | adutor | Cadeira Adutora (Máquina) | 24/10 | 75 kg × 10 | 2 | 50 kg × 10 | ↑ |
 | outro | biceps | Rosca Acima da Cabeça (Cabo) | 04/10 | 30 kg × 6 | 4 | – |  |
-| outro | biceps | Rosca Direta (Halter) | 22/12 | 35 kg × 4 | 2 | 35 kg × 6 | ↓ |
+| outro | biceps | Rosca Direta (Halter) | 31/12 | 35 kg × 9 | 2 | 35 kg × 4 | ↑ |
 | outro | biceps | Rosca Direta (Máquina) | 02/09 | 20 kg × 20 | 3 | – |  |
 | outro | biceps | Rosca Martelo (Cabo) | 22/10 | 17.5 kg × 11 | 2 | – |  |
 | outro | biceps | Rosca Scott (Barra) | 04/10 | 30 kg × 10 | 3 | 25 kg × 15 | ↑ |
@@ -127,7 +127,7 @@
 | outro | ombro | Elevação Lateral (Halter) | 20/12 | 25 kg × 10 | 3 | 20 kg × 20 | ↑ |
 | outro | ombro | Elevação Lateral (Máquina) | 01/11 | 25 kg × 8 | 4 | 20 kg × 12 | ↑ |
 | outro | ombro | Face Pull | 04/10 | 17.5 kg × 20 | 3 | 15 kg × 10 | ↑ |
-| outro | peito | Crossover na Polia | 06/12 | 50 kg × 10 | 2 | 30 kg × 10 | ↑ |
+| outro | peito | Crossover na Polia | 31/12 | 50 kg × 16 | 3 | 50 kg × 10 | ↑ |
 | outro | peito | Crucifixo (Máquina) | 22/12 | 35 kg × 12 | 3 | 50 kg × 11 | ↓ |
 | outro | peito | Crucifixo Baixo (Cabo) | 25/11 | 25 kg × 10 | 3 | 15 kg × 12 | ↑ |
 | outro | peito | Crucifixo Declinado (Halter) | 15/12 | 20 kg × 14 | 3 | – |  |
@@ -137,12 +137,13 @@
 | outro | peito | Supino Inclinado (Barra) | 15/12 | 60 kg × 10 | 3 | 60 kg × 10 | → |
 | outro | peito | Supino Inclinado (Halter) | 28/10 | 50 kg × 10 | 3 | 45 kg × 12 | ↑ |
 | outro | peito | Supino Inclinado (Máquina Smith) | 25/11 | 60 kg × 19 | 3 | 60 kg × 10 | ↑ |
+| outro | peito | Supino Inclinado (Máquina) | 31/12 | 50 kg × 12 | 3 | – |  |
 | outro | peito | Supino Iso-Lateral (Máquina) | 09/12 | 60 kg × 10 | 3 | 60 kg × 10 | → |
 | outro | peito | Supino Reto (Barra) | 11/09 | 65 kg × 9 | 4 | – |  |
 | outro | peito | Supino Reto (Smith) | 20/12 | 60 kg × 10 | 3 | 60 kg × 10 | → |
 | outro | peito | Supino Reto em Pé | 05/11 | 60 kg × 10 | 3 | 60 kg × 10 | → |
 | outro | peito | Supino Sentado (Máquina) | 05/12 | 50 kg × 10 | 2 | 45 kg × 9 | ↑ |
-| outro | posterior | Cadeira Flexora (Máquina) | 11/11 | 30 kg × 30 | 4 | 35 kg × 20 | ↓ |
+| outro | posterior | Cadeira Flexora (Máquina) | 31/12 | 35 kg × 20 | 3 | 30 kg × 30 | ↑ |
 | outro | posterior | Levantamento Terra Romeno (Halter) | 05/12 | 50 kg × 11 | 3 | – |  |
 | outro | posterior | Levantamento Terra com Pernas Estendidas | 02/11 | 60 kg × 10 | 1 | 45 kg × 10 | ↑ |
 | outro | posterior | Mesa Flexora (Máquina) | 28/10 | 25 kg × 20 | 3 | 25 kg × 20 | → |
@@ -154,7 +155,7 @@
 | outro | quadriceps | Leg Press Unilateral (Máquina) | 10/10 | 55 kg × 20 | 2 | – |  |
 | outro | triceps | Extensão de Tríceps (Corda) | 22/12 | 15 kg × 22 | 3 | 21 kg × 10 | ↓ |
 | outro | triceps | Extensão de Tríceps (Máquina) | 07/10 | 40 kg × 13 | 3 | 45 kg × 10 | ↓ |
-| outro | triceps | Extensão de Tríceps Acima da Cabeça (Cabo) | 20/12 | 17.5 kg × 9 | 4 | 17.5 kg × 6 | ↑ |
+| outro | triceps | Extensão de Tríceps Acima da Cabeça (Cabo) | 31/12 | 20 kg × 10 | 3 | 17.5 kg × 9 | ↑ |
 | outro | triceps | Extensão de Tríceps Unilateral (Halter) | 05/12 | 12 kg × 14 | 5 | 10 kg × 18 | ↑ |
 | outro | triceps | Tríceps Coice (Cabo) | 19/10 | 5 kg × 20 | 2 | 5 kg × 20 | → |
 | outro | triceps | Tríceps Coice (Halter) | 07/10 | 8 kg × 20 | 3 | – |  |
@@ -162,7 +163,7 @@
 | outro | triceps | Tríceps na Polia Unilateral (Cabo) | 28/10 | 15 kg × 10 | 4 | 5 kg × 20 | ↑ |
 | outro | triceps | Tríceps na Polia com Corda | 24/10 | 12.5 kg × 15 | 3 | 15 kg × 20 | ↓ |
 
-Séries por grupo muscular (últimos 7 dias): costas 6
+Séries por grupo muscular (últimos 7 dias): costas 6, peito 6, posterior 3, triceps 3, biceps 2
 
 ## Recuperação
 
